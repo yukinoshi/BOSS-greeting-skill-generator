@@ -1,0 +1,7 @@
+# Keep personal profiles, source resumes and generated skills local.
+/candidate-profile*.md
+/resume*.md
+/resume*.pdf
+/resume*.docx
+/ai-job-greeting/
+/my-boss-hello/
