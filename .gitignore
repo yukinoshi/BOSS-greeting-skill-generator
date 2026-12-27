@@ -1,0 +1,9 @@
+# Default local job search files. Examples live under examples/.
+/candidate-profile*.md
+/resume*.md
+/resume*.html
+/resume*.pdf
+/resume*.docx
+/ai-job-greeting/
+/output/
+__pycache__/

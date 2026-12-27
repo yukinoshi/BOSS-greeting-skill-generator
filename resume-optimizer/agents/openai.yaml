@@ -1,0 +1,4 @@
+interface:
+  display_name: "岗位简历优化"
+  short_description: "把真实经历写成方便招聘者扫读、也便于 AI 准确提取的岗位简历"
+  default_prompt: "用 $resume-optimizer 根据我的经历和目标 JD 生成投递简历，把匹配依据和还需确认的问题单独列出。"
